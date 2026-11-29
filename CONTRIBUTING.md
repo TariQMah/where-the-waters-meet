@@ -2,7 +2,7 @@
 
 [Português (Brasil)](docs/pt-BR/CONTRIBUINDO.md)
 
-Contributions are welcome when the repository is publicly accessible, subject to review by the maintainer.
+Contributions are welcome, subject to review by the maintainer.
 
 ## Propose a change
 
@@ -19,9 +19,11 @@ npm test
 npm run build
 ```
 
-External contributors should fork the repository when available, create a focused branch and submit a pull request using their own Git identity. Describe the changes, tests performed and remaining limitations.
+External contributors should fork the repository, create a focused branch and submit a pull request using their own Git identity. Describe the changes, tests performed and remaining limitations.
 
 Use English for code and commit messages. Maintain the interface and user documentation in English and Brazilian Portuguese. Follow the writing guidelines in [AGENTS.md](AGENTS.md).
+
+Never commit credentials or include secret values in Vite client variables such as `VITE_*`. These values are bundled into public browser code. Use placeholders in examples and a server-side boundary if a future API requires a confidential key. Check staged changes before committing. If a secret is exposed, revoke or rotate it immediately and notify the maintainer privately.
 
 ## Data and licensing
 

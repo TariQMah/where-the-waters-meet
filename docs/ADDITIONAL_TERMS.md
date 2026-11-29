@@ -10,7 +10,7 @@ For verbatim source copies, section 4 requires appropriate copyright notices, pr
 
 ## Proposed wording
 
-> When conveying copies of covered original material, including as part of a derivative work, retain its project identification, “Where the Waters Meet”, the notice “Copyright © 2026 Kayo Willian” and a reference to the original repository (planned address after the rename: https://github.com/kayo-willian/where-the-waters-meet). When conveying modified material, identify changes and relevant dates so recipients can distinguish the original work from later changes.
+> When conveying copies of covered original material, including as part of a derivative work, retain its project identification, “Where the Waters Meet”, the notice “Copyright © 2026 Kayo Willian” and a reference to the original repository (https://github.com/kayo-willian/where-the-waters-meet). When conveying modified material, identify changes and relevant dates so recipients can distinguish the original work from later changes.
 
 Section 7(b) allows preservation of specified reasonable legal notices or author attributions in added material or in appropriate legal notices displayed by works containing it. This draft specifies retention in the material itself. The name identifies its origin. Derivatives may use a different name. Identification of changes also draws on sections 5(a) and 7(c).
 

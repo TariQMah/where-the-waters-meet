@@ -10,7 +10,7 @@ Na transmissão de cópias literais do código-fonte, a seção 4 exige, entre o
 
 ## Texto proposto para eventual adoção
 
-> Ao transmitir cópias do material autoral abrangido por este termo, inclusive quando incorporado a uma obra derivada, preserve no material os seguintes elementos de seu aviso de origem: “Where the Waters Meet”, “Copyright © 2026 Kayo Willian” e a referência ao repositório original (endereço previsto após a renomeação: <https://github.com/kayo-willian/where-the-waters-meet>). Em versões modificadas transmitidas, identifique as modificações e a data pertinente de modo que o destinatário possa distinguir o trabalho original das alterações posteriores.
+> Ao transmitir cópias do material autoral abrangido por este termo, inclusive quando incorporado a uma obra derivada, preserve no material os seguintes elementos de seu aviso de origem: “Where the Waters Meet”, “Copyright © 2026 Kayo Willian” e a referência ao repositório original (<https://github.com/kayo-willian/where-the-waters-meet>). Em versões modificadas transmitidas, identifique as modificações e a data pertinente de modo que o destinatário possa distinguir o trabalho original das alterações posteriores.
 
 A seção 7(b) permite exigir a preservação de avisos legais e atribuições razoáveis específicos no material acrescentado ou nos avisos legais apropriados exibidos pelas obras que o contenham. A minuta propõe manter os avisos no próprio material. O nome do projeto identifica sua procedência e a versão derivada pode adotar outro nome. A identificação das alterações também se apoia nas seções 5(a) e 7(c).
 

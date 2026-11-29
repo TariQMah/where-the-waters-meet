@@ -10,4 +10,8 @@
 - Registro de atribuições de terceiros, assistência de IA e inspiração inicial.
 - Políticas de comunidade, modelos de contribuição e documentação de desenvolvimento.
 
+- Publicação do repositório com o nome definitivo, links de contribuição e badges.
+- Configuração de CI, CodeQL e Dependency Review, com atualização manual de versões das dependências.
+- Reforço das regras de exclusão de credenciais e dados locais.
+
 O mapa carregou no Ubuntu do proprietário. A aceleração gráfica e o desempenho ainda não foram verificados. Não há versão estável nem tag de lançamento.

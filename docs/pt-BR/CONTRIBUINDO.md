@@ -2,7 +2,7 @@
 
 [English](../../CONTRIBUTING.md)
 
-Contribuições serão bem-vindas quando o repositório estiver publicamente acessível, mediante revisão do responsável.
+Contribuições são bem-vindas, mediante revisão do responsável.
 
 ## Propor uma alteração
 
@@ -19,9 +19,11 @@ npm test
 npm run build
 ```
 
-Colaboradores externos devem fazer um fork quando disponível, criar uma branch dedicada e enviar um pull request com sua própria identidade Git. Descreva as alterações, os testes realizados e as limitações restantes.
+Colaboradores externos devem fazer um fork, criar uma branch dedicada e enviar um pull request com sua própria identidade Git. Descreva as alterações, os testes realizados e as limitações restantes.
 
 Utilize inglês no código e nas mensagens de commit. Mantenha a interface e a documentação do usuário em inglês e português brasileiro. Siga as orientações de escrita do [AGENTS.md](../../AGENTS.md).
+
+Nunca versione credenciais nem inclua segredos em variáveis do cliente Vite, como `VITE_*`. Esses valores são incorporados ao código público do navegador. Utilize valores fictícios em exemplos e mantenha futuras chaves confidenciais de APIs em um ambiente de servidor. Confira as alterações preparadas para commit. Se um segredo vazar, revogue-o ou rotacione-o imediatamente e informe o responsável em particular.
 
 ## Dados e licenciamento
 

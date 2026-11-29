@@ -10,4 +10,8 @@
 - Recorded third-party attribution, AI assistance and the initial project inspiration.
 - Added community policies, contribution templates and development documentation.
 
+- Published the repository under its definitive name, added public contribution links and project badges.
+- Configured CI, CodeQL and dependency review, with manual dependency version updates.
+- Hardened local credential and data exclusions.
+
 The map loaded on the owner's Ubuntu system. Hardware acceleration and performance remain unverified. No stable release or version tag exists yet.

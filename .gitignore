@@ -1,4 +1,4 @@
-# Dependencies, build output and test caches
+# Dependencies, builds and caches
 node_modules/
 dist/
 target/
@@ -10,35 +10,87 @@ coverage/
 .cache/
 .pytest_cache/
 __pycache__/
+.venv/
+venv/
 
-# Private settings and local credentials
+# Local environment files and credentials at any depth
 .env
 .env.*
-!.env.example
-!.env.*.example
-/credenciais/
-/segredos/
-/tokens/
+*.env
+*.env.*
+.envrc
+.npmrc.local
+.npmrc
+.netrc
+.pypirc
+credentials/
+credential/
+secrets/
+tokens/
+credenciais/
+segredos/
+private-keys/
+.ssh/
+.aws/
+.gnupg/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 *.pem.local
 *.key.local
+id_rsa*
+id_ed25519*
+credentials.json
+credentials.*.json
+client_secret*.json
+service-account*.json
+service_account*.json
+secrets.json
+secrets.*.json
+tokens.json
+token.json
+*.secret
+*.secrets
+# Only sanitized example environment files may be committed
+!.env.example
+!.env.*.example
+!*.env.example
+!*.env.*.example
 
-# Local data and processing outputs
+# Local geospatial inputs and generated outputs
+/data/downloads/
+/data/raw/
+/data/intermediate/
+/data/cache/
+/data/local/
+/data/databases/
+/data/private/
 /dados/downloads/
 /dados/brutos/
 /dados/intermediarios/
 /dados/cache/
 /dados/bancos-locais/
 /cache-cartografico/
-
-# QGIS and GDAL auxiliary files
+/gdal-temporario/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.gpkg-wal
+*.gpkg-shm
 *.qgs~
 *.qgz~
 *.aux.xml.tmp
-*.gpkg-shm
-*.gpkg-wal
-/gdal-temporario/
 
-# Editors, operating systems and local logs
+# Local editor, operating system and diagnostic files
 *.swp
 *.swo
 *~
@@ -46,3 +98,5 @@ __pycache__/
 Thumbs.db
 *.log
 /tmp/
+playwright-report/
+test-results/

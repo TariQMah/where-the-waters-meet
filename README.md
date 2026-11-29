@@ -1,5 +1,7 @@
 # Where the Waters Meet
 
+[![GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/LICENSE) [![CI](https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml) [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/package.json) [![MapLibre GL JS](https://img.shields.io/badge/MapLibre_GL_JS-5.24-396CB2)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/package.json) [![Node.js](https://img.shields.io/badge/Node.js-24_LTS-339933?logo=node.js&logoColor=white)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/package.json) [![Open issues](https://img.shields.io/github/issues/kayo-willian/where-the-waters-meet)](https://github.com/kayo-willian/where-the-waters-meet/issues) [![Discussions](https://img.shields.io/badge/Discussions-open-586069)](https://github.com/kayo-willian/where-the-waters-meet/discussions)
+
 [Português (Brasil)](docs/pt-BR/README.md)
 
 Where the Waters Meet is an independent project for geographic, hydrological and environmental exploration of Amazonian waters. Its name refers to the meeting of the Tapajós and Amazonas rivers in Santarém, Pará, Brazil.
@@ -8,16 +10,16 @@ The experimental map for the planned `v0.0.1` opens in Santarém. Pan, zoom and 
 
 ## Run locally on Ubuntu
 
-Use Git with access to the private repository, Node.js 24 LTS, npm and a WebGL-capable browser. Installation and online cartography require internet access.
+Use Git, Node.js 24 LTS, npm and a WebGL-capable browser. Installation and online cartography require internet access.
 
 ```sh
-git clone https://github.com/kayo-willian/onde-as-aguas-se-encontram.git
-cd onde-as-aguas-se-encontram
+git clone https://github.com/kayo-willian/where-the-waters-meet.git
+cd where-the-waters-meet
 npm ci
 npm run dev
 ```
 
-After the owner renames the repository, use `https://github.com/kayo-willian/where-the-waters-meet.git` and enter `where-the-waters-meet`. Open the local address printed by Vite, usually `http://localhost:5173`. Use `npm run typecheck` for type checking, `npm test` for tests, `npm run build` to create `dist/` and `npm run preview` to serve the build locally.
+Open the local address printed by Vite, usually `http://localhost:5173`. Use `npm run typecheck` for type checking, `npm test` for tests, `npm run build` to create `dist/` and `npm run preview` to serve the build locally.
 
 ## Graphics testing in Firefox
 
@@ -60,7 +62,11 @@ The map serves informational and educational purposes. Consult official services
 
 ## Contributing and security
 
+The repository is public and open to contributions. Browse [open issues](https://github.com/kayo-willian/where-the-waters-meet/issues) for scoped tasks or use [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions) for questions and ideas. The project remains experimental; no stable release or hosted application is announced.
+
 See the [contribution guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).
+
+CI checks types, tests and builds on pushes and pull requests. CodeQL and dependency review are configured for the public repository. Dependency version updates are reviewed manually rather than opened automatically. Never include credentials in commits, screenshots, issue reports or client-side configuration. See [security guidance](SECURITY.md) and [privacy information](docs/PRIVACY.md).
 
 See also the [changelog](CHANGELOG.md), [roadmap](docs/ROADMAP.md), [architecture](docs/ARCHITECTURE.md) and [privacy information](docs/PRIVACY.md).
 
