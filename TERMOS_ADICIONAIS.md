@@ -8,9 +8,9 @@ Na transmissão de cópias literais do código-fonte, a seção 4 exige, entre o
 
 ## Texto proposto para eventual adoção
 
-> Ao transmitir cópias do material autoral abrangido por este termo, inclusive quando incorporado a uma obra derivada, preserve no material os seguintes elementos de seu aviso de origem: “Pérola — Onde as Águas se Encontram”, “Copyright © 2026 Kayo Willian” e a referência ao repositório original <https://github.com/kayo-willian/onde-as-aguas-se-encontram>. Em versões modificadas transmitidas, identifique as modificações e a data pertinente de modo que o destinatário possa distinguir o trabalho original das alterações posteriores.
+> Ao transmitir cópias do material autoral abrangido por este termo, inclusive quando incorporado a uma obra derivada, preserve no material os seguintes elementos de seu aviso de origem: “Pérola: Onde as Águas se Encontram”, “Copyright © 2026 Kayo Willian” e a referência ao repositório original <https://github.com/kayo-willian/onde-as-aguas-se-encontram>. Em versões modificadas transmitidas, identifique as modificações e a data pertinente de modo que o destinatário possa distinguir o trabalho original das alterações posteriores.
 
-A seção 7(b) permite exigir a preservação de avisos legais e atribuições razoáveis específicos no material acrescentado ou nos avisos legais apropriados exibidos pelas obras que o contenham. A minuta escolhe a preservação no próprio material. O nome do projeto identifica sua procedência e a versão derivada pode adotar outro nome. A identificação das alterações também se apoia nas seções 5(a) e 7(c).
+A seção 7(b) permite exigir a preservação de avisos legais e atribuições razoáveis específicos no material acrescentado ou nos avisos legais apropriados exibidos pelas obras que o contenham. A minuta propõe manter os avisos no próprio material. O nome do projeto identifica sua procedência e a versão derivada pode adotar outro nome. A identificação das alterações também se apoia nas seções 5(a) e 7(c).
 
 ## Alcance e aprovação
 
@@ -18,4 +18,4 @@ O uso e a modificação privados, sem transmissão de cópias, não exigem publi
 
 A minuta preserva o uso comercial e acadêmico, a modificação, a redistribuição, a criação de forks e o desenvolvimento de derivados conforme a GPL. Seu alcance depende dos direitos do titular sobre o material e da razoabilidade da atribuição. Ela não garante proteção absoluta contra plágio.
 
-Caso aprove o texto, o titular deverá delimitar os arquivos autorais abrangidos e inserir nos respectivos fontes os termos aplicáveis ou um aviso indicando onde encontrá-los, conforme a seção 7. Nenhuma exigência da minuta se estende automaticamente a materiais de terceiros.
+Caso aprove o texto, o titular deverá delimitar os arquivos autorais abrangidos e incluir nos arquivos de código-fonte os termos aplicáveis ou um aviso indicando onde encontrá-los, conforme a seção 7. Nenhuma exigência da minuta se estende automaticamente a materiais de terceiros.

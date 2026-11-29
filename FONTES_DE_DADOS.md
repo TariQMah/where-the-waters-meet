@@ -4,13 +4,13 @@
 
 O Pérola consulta a camada raster padrão do OpenStreetMap em `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. A OpenStreetMap Foundation opera o serviço com dados dos colaboradores do OpenStreetMap, licenciados sob a ODbL 1.0. A atribuição aparece no mapa com link para os [direitos autorais](https://www.openstreetmap.org/copyright).
 
-Os blocos de 256 × 256 pixels usam a grade Web Mercator (EPSG:3857). A resolução no terreno depende da latitude e do zoom. O navegador solicita os blocos necessários à visualização e utiliza o cache HTTP. A consulta é feita durante o uso, sem aquisição de um conjunto datado ou garantia de periodicidade. A camada auxilia a orientação geográfica no teste e não determina a extensão atual dos rios.
+Os blocos de 256 × 256 pixels usam a grade Web Mercator (EPSG:3857). A resolução no terreno depende da latitude e do zoom. O navegador solicita os blocos necessários à visualização e utiliza o cache HTTP. O mapa consulta o serviço durante a navegação. Os blocos não têm uma data de referência única nem frequência garantida de atualização. A camada auxilia a orientação geográfica no teste e não determina a extensão atual dos rios.
 
 O uso interativo local dispensa chave e pagamento. A política exige atribuição visível, envio do referenciador pelo navegador e respeito aos cabeçalhos de cache. Proíbe baixar áreas em massa e preparar mapas offline com esse serviço. A disponibilidade depende de recursos compartilhados, sem garantia. Consulte a [política oficial de uso](https://operations.osmfoundation.org/policies/tiles/).
 
 ## Fontes candidatas
 
-As bases abaixo serão investigadas para usos específicos. Antes de incorporar um produto, será preciso verificar sua procedência, licença, cobertura, período de referência e adequação ao uso pretendido.
+Antes de usar uma das fontes a seguir, confira sua procedência, licença, cobertura e período de referência. A tabela indica o que avaliar em cada caso.
 
 | Tema | Fontes candidatas | O que investigar |
 | --- | --- | --- |
@@ -40,4 +40,4 @@ Documentar, quando aplicável:
 3. Resolução espacial, escala cartográfica e sistema de referência de coordenadas.
 4. Unidade de medida, método de processamento e limitações conhecidas.
 
-A data de obtenção informa quando o arquivo foi adquirido. O período representado informa a que época pertencem suas observações. Registre ambos, inclusive em cópias locais, e mantenha as atribuições nos [créditos de terceiros](CREDITOS_DE_TERCEIROS.md).
+Distinga a data de obtenção do arquivo do período em que as observações foram feitas. Registre ambos, inclusive em cópias locais, e mantenha as atribuições nos [créditos de terceiros](CREDITOS_DE_TERCEIROS.md).

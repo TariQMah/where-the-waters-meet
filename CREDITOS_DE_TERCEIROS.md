@@ -7,6 +7,6 @@
 | [TypeScript](https://www.typescriptlang.org/docs/) | Microsoft e colaboradores | 5.9.3 | Apache-2.0 | Verificação estática dos tipos. |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Colaboradores do OpenStreetMap e OpenStreetMap Foundation | Serviço contínuo, sem versão fixada | Dados sob ODbL 1.0 e política do serviço de blocos | Cartografia raster consultada sob demanda. |
 
-Os pacotes são utilizados sem modificações locais. As versões transitivas e suas origens estão no [arquivo de lock](package-lock.json). Preserve os avisos de copyright, as condições e as isenções das licenças originais. A seção Sobre o Pérola dá acesso ao arquivo original de licença e avisos distribuído com o MapLibre GL JS, incluído também na compilação. Os pacotes instalados contêm seus textos de licença.
+O Pérola usa os pacotes sem alterações locais. O npm registra a origem e a versão de cada dependência, inclusive das indiretas, no [arquivo de versões](package-lock.json). Preserve os avisos de copyright, as condições e as isenções das licenças originais. A seção Sobre o Pérola dá acesso ao arquivo original de licença e avisos distribuído com o MapLibre GL JS, incluído também na compilação. Os pacotes instalados contêm seus textos de licença.
 
 O mapa exibe a atribuição “© colaboradores do OpenStreetMap” com acesso à página de direitos autorais. As condições do serviço estão em [Fontes de dados](FONTES_DE_DADOS.md). A licença do código autoral do Pérola é a [GNU GPL versão 3](LICENSE), obtida do [projeto GNU](https://www.gnu.org/licenses/gpl-3.0.txt).
