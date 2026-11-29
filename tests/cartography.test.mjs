@@ -14,9 +14,15 @@ test('longitude wraps in either direction', () => {
   }
 })
 
-test('the raster layer credits OpenStreetMap', () => {
-  const style = mapStyle('en')
-  const src = style.sources[style.layers[0].source]
-  assert.deepEqual(src.tiles, ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'])
-  assert.match(src.attribution, /https:\/\/www\.openstreetmap\.org\/copyright/)
-})
+for (const [language, credit] of [
+  ['en', 'OpenStreetMap contributors'],
+  ['pt-BR', 'colaboradores do OpenStreetMap'],
+]) {
+  test(`the raster layer credits OpenStreetMap in ${language}`, () => {
+    const style = mapStyle(language)
+    const source = style.sources[style.layers[0].source]
+    assert.deepEqual(source.tiles, ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'])
+    assert.ok(source.attribution.includes('https://www.openstreetmap.org/copyright'))
+    assert.ok(source.attribution.includes(credit))
+  })
+}

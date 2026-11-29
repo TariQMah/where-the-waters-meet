@@ -6,17 +6,17 @@ export const initialView: CameraOptions = {
 
 export function mapStyle(language: string): StyleSpecification {
   return {
-  version: 8,
-  sources: {
-    osm: {
-      type: 'raster',
-      tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
-      tileSize: 256,
-      maxzoom: 19,
-      attribution: `© <a href="https://www.openstreetmap.org/copyright">${language === 'pt-BR' ? 'colaboradores do OpenStreetMap' : 'OpenStreetMap contributors'}</a>`,
+    version: 8,
+    sources: {
+      osm: {
+        type: 'raster',
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        tileSize: 256,
+        maxzoom: 19,
+        attribution: `© <a href="https://www.openstreetmap.org/copyright">${language === 'pt-BR' ? 'colaboradores do OpenStreetMap' : 'OpenStreetMap contributors'}</a>`,
+      },
     },
-  },
-  layers: [{ id: 'cartography', type: 'raster', source: 'osm', paint: { 'raster-fade-duration': 0 } }],
+    layers: [{ id: 'cartography', type: 'raster', source: 'osm', paint: { 'raster-fade-duration': 0 } }],
   }
 }
 
