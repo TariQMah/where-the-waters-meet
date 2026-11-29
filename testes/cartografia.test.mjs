@@ -13,7 +13,7 @@ test('voltas em ambos os sentidos preservam a longitude do centro', () => {
   }
 })
 
-test('a camada visível referencia a fonte padrão com atribuição vinculada', () => {
+test('a camada do mapa usa os blocos padrão e inclui o link de atribuição do OpenStreetMap', () => {
   const fonte = estilo.sources[estilo.layers[0].source]
   assert.deepEqual(fonte.tiles, ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'])
   assert.match(fonte.attribution, /https:\/\/www\.openstreetmap\.org\/copyright/)

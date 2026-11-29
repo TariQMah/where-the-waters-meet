@@ -30,13 +30,13 @@ function iniciar() {
         'Map.Title': 'Mapa interativo de Santarém',
         'NavigationControl.ZoomIn': 'Aproximar',
         'NavigationControl.ZoomOut': 'Afastar',
-        'NavigationControl.ResetBearing': 'Arraste para girar ou clique para orientar ao norte',
+        'NavigationControl.ResetBearing': 'Arraste para girar ou clique para alinhar o mapa ao norte',
         'AttributionControl.ToggleAttribution': 'Exibir créditos cartográficos',
       },
     })
   } catch {
     document.querySelector('#webgl')!.textContent = 'Contexto gráfico indisponível'
-    informarFalha('Falha gráfica', 'Não foi possível iniciar o mapa. Verifique o suporte a WebGL na seção Gráficos de about:support no Firefox.')
+    informarFalha('Falha gráfica', 'Não foi possível iniciar o mapa. No Firefox, abra about:support e consulte a seção Gráficos para verificar o suporte a WebGL.')
     return
   }
 
@@ -52,12 +52,12 @@ function iniciar() {
   acompanharDiagnostico(mapa)
   mapa.on('move', atualizarCentro)
   mapa.on('dataloading', () => {
-    if (aviso.hidden) estado.textContent = 'Carregando cartografia'
+    if (aviso.hidden) estado.textContent = 'Carregando o mapa'
   })
   mapa.on('idle', () => {
     if (aviso.hidden) estado.textContent = 'Carregado'
   })
-  mapa.on('error', () => informarFalha('Falha de carregamento', 'Parte da cartografia não carregou. Verifique sua conexão e tente novamente.'))
+  mapa.on('error', () => informarFalha('Falha de carregamento', 'Não foi possível carregar parte do mapa. Verifique sua conexão e tente novamente.'))
   mapa.on('webglcontextlost', () => informarFalha('Contexto gráfico perdido', 'O navegador interrompeu a renderização do mapa. Tente novamente.'))
 }
 iniciar()
