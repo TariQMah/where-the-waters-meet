@@ -1,6 +1,6 @@
 # Onde as Águas se Encontram
 
-![Ilustração conceitual inspirada no encontro dos rios Tapajós e Amazonas](../assets/cover.png)
+![Ilustração conceitual inspirada no encontro dos rios Tapajós e Amazonas](../assets/cover2.png)
 
 <p align="center">
   <a href="../../LICENSE"><img alt="Licença GPL-3.0-only" src="https://img.shields.io/badge/Licen%C3%A7a-GPL--3.0--only-246B58?style=flat-square"></a>
