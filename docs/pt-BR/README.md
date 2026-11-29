@@ -37,7 +37,7 @@ A área inicial de estudo se estende em direção ao Arapiuns, Alter do Chão, B
 | Inglês e português brasileiro | Rede hidrográfica conectada |
 | Diagnóstico gráfico local | Observações ambientais |
 
-O mapa base utiliza blocos raster do OpenStreetMap. A troca de idioma atualmente recarrega a câmera inicial. O mapa carregou no Firefox no Ubuntu; o desempenho gráfico e a compatibilidade com outras distribuições Linux ainda precisam ser testados.
+O mapa base utiliza blocos raster do OpenStreetMap. A troca de idioma mantém o mapa onde ele estava: a câmera é salva no armazenamento de sessão do navegador e restaurada quando a página é recarregada, e nunca é enviada para nenhum lugar. O controle de redefinição continua retornando à vista inicial. O mapa carregou no Firefox no Ubuntu; o desempenho gráfico e a compatibilidade com outras distribuições Linux ainda precisam ser testados.
 
 ## Primeiros passos
 
