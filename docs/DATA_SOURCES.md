@@ -1,6 +1,6 @@
 # Data sources
 
-[Português (Brasil)](docs/pt-BR/FONTES_DE_DADOS.md)
+[Português (Brasil)](pt-BR/FONTES_DE_DADOS.md)
 
 ## Experimental basemap
 

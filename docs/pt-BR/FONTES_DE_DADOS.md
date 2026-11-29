@@ -1,6 +1,6 @@
 # Fontes de dados
 
-[English](../../DATA_SOURCES.md)
+[English](../DATA_SOURCES.md)
 
 ## Base utilizada no mapa experimental
 

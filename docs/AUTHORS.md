@@ -1,6 +1,6 @@
 # Authorship
 
-[Português (Brasil)](docs/pt-BR/AUTORES.md)
+[Português (Brasil)](pt-BR/AUTORES.md)
 
 Kayo Willian conceived Where the Waters Meet in Santarém, Pará, Brazil.
 

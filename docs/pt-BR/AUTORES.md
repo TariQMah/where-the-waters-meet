@@ -1,6 +1,6 @@
 # Autoria
 
-[English](../../AUTHORS.md)
+[English](../AUTHORS.md)
 
 **Kayo Willian** é o autor original do projeto *Onde as Águas se Encontram*.
 

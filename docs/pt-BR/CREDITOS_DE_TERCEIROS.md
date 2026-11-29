@@ -1,6 +1,6 @@
 # Créditos de terceiros
 
-[English](../../THIRD_PARTY_NOTICES.md)
+[English](../THIRD_PARTY_NOTICES.md)
 
 | Componente | Responsável | Versão | Licença | Finalidade |
 | --- | --- | --- | --- | --- |

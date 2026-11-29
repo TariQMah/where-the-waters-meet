@@ -1,6 +1,6 @@
 # Avisos legais
 
-[English](../../NOTICE.md)
+[English](../NOTICE.md)
 
 Kayo Willian criou Onde as Águas se Encontram como projeto independente em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian.
 

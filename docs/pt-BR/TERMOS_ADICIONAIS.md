@@ -1,6 +1,6 @@
 # Proposta de preservação da autoria
 
-[English](../../ADDITIONAL_TERMS.md)
+[English](../ADDITIONAL_TERMS.md)
 
 **Minuta pendente de aprovação expressa de Kayo Willian.** A inclusão deste documento no repositório não aprova a minuta nem acrescenta condições à licença vigente. A [GNU GPL versão 3](../../LICENSE) rege o código autoral.
 

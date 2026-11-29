@@ -1,6 +1,6 @@
 # Isenção de responsabilidade
 
-[English](../../DISCLAIMER.md)
+[English](../DISCLAIMER.md)
 
 Onde as Águas se Encontram é um projeto independente e experimental, de finalidade informativa e educacional. Não representa instituições públicas ou privadas. Não presta serviço oficial de monitoramento ambiental, previsão meteorológica, alerta de desastres ou orientação de segurança. A cartografia do projeto é inadequada para navegação fluvial. Em situações de risco, consulte as informações da Defesa Civil e os comunicados das autoridades competentes.
 

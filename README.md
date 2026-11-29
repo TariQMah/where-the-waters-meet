@@ -52,11 +52,11 @@ Rust is under consideration for building and validating the river network graph 
 
 ## Authorship, citation and responsible use
 
-Kayo Willian conceived the project in Santarém, Pará, Brazil. Copyright © 2026 Kayo Willian. Original code is licensed under GNU GPL version 3 only (`GPL-3.0-only`). External materials retain their own terms. See [authorship](AUTHORS.md), the [license](LICENSE), [legal notice](NOTICE.md) and [proposed additional terms pending approval](ADDITIONAL_TERMS.md).
+Kayo Willian conceived the project in Santarém, Pará, Brazil. Copyright © 2026 Kayo Willian. Original code is licensed under GNU GPL version 3 only (`GPL-3.0-only`). External materials retain their own terms. See [authorship](docs/AUTHORS.md), the [license](LICENSE), [legal notice](docs/NOTICE.md) and [proposed additional terms pending approval](docs/ADDITIONAL_TERMS.md).
 
 When using the project in research, articles, presentations or other work, cite the author, project title and repository using the [citation metadata](CITATION.cff). English is the primary language. User documentation and the interface are also available in Brazilian Portuguese.
 
-The map serves informational and educational purposes. Consult official services for river navigation, warnings and safety decisions. See the [disclaimer](DISCLAIMER.md), [data sources](DATA_SOURCES.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [Git exclusion rules](.gitignore).
+The map serves informational and educational purposes. Consult official services for river navigation, warnings and safety decisions. See the [disclaimer](docs/DISCLAIMER.md), [data sources](docs/DATA_SOURCES.md), [third-party notices](docs/THIRD_PARTY_NOTICES.md) and [Git exclusion rules](.gitignore).
 
 ### AI Assistance
 
