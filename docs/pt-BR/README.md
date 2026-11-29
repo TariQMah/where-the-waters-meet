@@ -1,6 +1,6 @@
 # Onde as Águas se Encontram
 
-[English](README.md)
+[English](../../README.md)
 
 Onde as Águas se Encontram é um projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós. O nome do projeto remete ao encontro do Tapajós com o Amazonas.
 
@@ -60,13 +60,13 @@ O projeto prevê testar Rust na construção e validação do grafo hidrográfic
 
 ## Autoria, licença e citação
 
-Kayo Willian criou o projeto Onde as Águas se Encontram em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral será distribuído sob a GNU GPL versão 3 exclusivamente (`GPL-3.0-only`). Materiais de terceiros conservam suas próprias licenças. Consulte a [autoria](docs/pt-BR/AUTORES.md), a [licença integral](LICENSE), os [avisos legais](docs/pt-BR/AVISOS_LEGAIS.md) e a [proposta de termos adicionais, pendente de aprovação](docs/pt-BR/TERMOS_ADICIONAIS.md).
+Kayo Willian criou o projeto Onde as Águas se Encontram em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral será distribuído sob a GNU GPL versão 3 exclusivamente (`GPL-3.0-only`). Materiais de terceiros conservam suas próprias licenças. Consulte a [autoria](AUTORES.md), a [licença integral](../../LICENSE), os [avisos legais](AVISOS_LEGAIS.md) e a [proposta de termos adicionais, pendente de aprovação](TERMOS_ADICIONAIS.md).
 
-Ao utilizar o projeto Onde as Águas se Encontram em pesquisa, artigo, apresentação ou outro trabalho, cite Kayo Willian, o título do projeto e o repositório conforme os [metadados de citação](CITATION.cff). O inglês é o idioma principal. A documentação e a interface também estão disponíveis em português brasileiro.
+Ao utilizar o projeto Onde as Águas se Encontram em pesquisa, artigo, apresentação ou outro trabalho, cite Kayo Willian, o título do projeto e o repositório conforme os [metadados de citação](../../CITATION.cff). O inglês é o idioma principal. A documentação e a interface também estão disponíveis em português brasileiro.
 
 ## Dados e responsabilidade
 
-O projeto tem finalidade informativa e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte os serviços oficiais competentes. Veja a [isenção de responsabilidade](docs/pt-BR/ISENCAO_DE_RESPONSABILIDADE.md), as [fontes de dados em investigação](docs/pt-BR/FONTES_DE_DADOS.md) e o [registro de créditos de terceiros](docs/pt-BR/CREDITOS_DE_TERCEIROS.md). As [regras do Git](.gitignore) separam arquivos locais dos materiais destinados ao versionamento.
+O projeto tem finalidade informativa e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte os serviços oficiais competentes. Veja a [isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md), as [fontes de dados em investigação](FONTES_DE_DADOS.md) e o [registro de créditos de terceiros](CREDITOS_DE_TERCEIROS.md). As [regras do Git](../../.gitignore) separam arquivos locais dos materiais destinados ao versionamento.
 
 ### Assistência de Inteligência Artificial
 

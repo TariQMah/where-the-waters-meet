@@ -1,6 +1,6 @@
 # Where the Waters Meet
 
-[Português (Brasil)](README.pt-BR.md)
+[Português (Brasil)](docs/pt-BR/README.md)
 
 Where the Waters Meet is an independent project for geographic, hydrological and environmental exploration of Amazonian waters. Its name refers to the meeting of the Tapajós and Amazonas rivers in Santarém, Pará, Brazil.
 
