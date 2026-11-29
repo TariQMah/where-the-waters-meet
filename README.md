@@ -2,7 +2,28 @@
 
 O Pérola é um projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós. O nome vem de “Pérola do Tapajós”, como Santarém é conhecida. O subtítulo remete ao encontro do Tapajós com o Amazonas.
 
-**Estado atual:** fundação documental. Ainda não há aplicação funcional. A água orientará a experiência de exploração. Cidades e limites administrativos servirão de referência para localizar rios, comunidades e estações ao longo de seus percursos.
+**Estado atual:** primeira implementação experimental da futura `v0.0.1`, pronta para validação física. O mapa começa em Santarém e permite deslocar, aproximar, afastar e girar. A bússola orienta ao norte e o botão de retorno restaura a câmera inicial. A escala métrica, as coordenadas do centro e a atribuição acompanham a navegação.
+
+## Executar no Ubuntu
+
+Requisitos: Git com acesso ao repositório privado, Node.js 24 LTS, npm e Firefox com WebGL disponível. A instalação e a cartografia online precisam de internet.
+
+```sh
+git clone https://github.com/kayo-willian/onde-as-aguas-se-encontram.git
+cd onde-as-aguas-se-encontram
+npm ci
+npm run dev
+```
+
+Abra o endereço local indicado pelo Vite (normalmente `http://localhost:5173`). Use `npm run verificar` para conferir os tipos, `npm test` para os testes, `npm run build` para gerar a pasta `dist/` e `npm run preview` para servir essa compilação localmente.
+
+## Teste gráfico no Firefox
+
+1. Consulte a seção **Gráficos** de `about:support` e anote a versão do Firefox, o protocolo de janela, a composição e os renderizadores WebGL informados. No Ubuntu de destino, confira se a sessão usa Wayland.
+2. Abra o Pérola e confirme que Santarém, o Tapajós e o Amazonas aparecem. Abra **Diagnóstico gráfico**. Registre o contexto usado, o renderizador disponível e a resolução. O navegador pode ocultar o modelo da GPU.
+3. Arraste o mapa, altere o zoom e gire arrastando com o botão direito. Pelo teclado, focalize o mapa e use as setas para mover, +/− para zoom e Shift com seta lateral para girar. Confira a escala e as coordenadas. Clique na bússola e depois em **Voltar à visão inicial**.
+4. Com o diagnóstico aberto, arraste continuamente por alguns segundos e observe a última estimativa de quadros por segundo. Repita com a mesma área de janela e zoom. A amostra cobre quadros renderizados durante o movimento, em intervalos de pelo menos meio segundo. Anote travamentos, falhas de carregamento ou mensagens gráficas. Essas medidas ficam no navegador.
+5. O MapLibre 5.24.1 tenta WebGL2 e depois WebGL1. O mapa usa um pixel de renderização por pixel CSS para limitar a carga gráfica em telas de alta densidade. O resultado depende do navegador, driver e GPU. A compatibilidade da Intel HD Graphics 4000 requer teste físico. Blocos cartográficos exigem conexão e podem falhar ou estar em cache.
 
 ## De Santarém à bacia do Tapajós
 
@@ -12,7 +33,7 @@ A expansão acompanhará a bacia do Tapajós através das divisas estaduais. A f
 
 ## Etapas previstas
 
-A primeira versão planejada, `v0.0.1`, terá apenas uma base cartográfica interativa centrada em Santarém. Servirá para verificar navegação, aproximação, afastamento, rotação, compatibilidade gráfica, desempenho em Linux e viabilidade da tecnologia escolhida. Depois serão investigados os registros reais de uma estação hidrológica, as superfícies dos rios na região e os limites territoriais oficiais, considerando qualidade das geometrias, escala, resolução e período de referência.
+Após a validação da primeira versão, serão investigados os registros reais de uma estação hidrológica, as superfícies dos rios e os limites territoriais oficiais, considerando qualidade das geometrias, escala, resolução e período de referência.
 
 A visão de longo prazo inclui:
 
@@ -24,7 +45,7 @@ A visão de longo prazo inclui:
 
 ## Direção tecnológica
 
-TypeScript é a linguagem prevista para a interface e a navegação. HTML e CSS cuidarão da estrutura, acessibilidade, responsividade e identidade visual. Vite é considerado para desenvolvimento e compilação. MapLibre GL JS é o principal candidato para exibir camadas, polígonos, linhas e relevo. Sua adoção dependerá de testes de compatibilidade e desempenho.
+A interface usa TypeScript, HTML e CSS. Vite fornece o ambiente local e compila a aplicação. MapLibre GL JS exibe a cartografia do OpenStreetMap. A avaliação de desempenho no computador de destino orientará a continuidade dessa escolha.
 
 Rust é uma escolha de experimentação para construir e validar o grafo hidrográfico de **Seguir o Rio**. Cada trecho deverá ter suas conexões verificadas antes de compor percursos ou calcular distâncias ao longo do rio. GeoJSON é um formato candidato para os vetores. Mapshaper poderá simplificar limites compartilhados e QGIS auxiliará a inspeção e a comparação visual das geometrias. PMTiles, Three.js, GLSL, WebAssembly, Tauri, SQLite e Python poderão ser avaliados conforme necessidades concretas.
 

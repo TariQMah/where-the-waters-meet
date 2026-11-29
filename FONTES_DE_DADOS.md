@@ -1,6 +1,16 @@
 # Fontes de dados
 
-Este registro reúne candidatos à investigação cartográfica e científica. Ainda não há integração confirmada. Antes de incorporar um produto, será preciso verificar sua procedência, licença, cobertura, período de referência e adequação ao uso pretendido.
+## Base utilizada no mapa experimental
+
+O Pérola consulta a camada raster padrão do OpenStreetMap em `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. A OpenStreetMap Foundation opera o serviço com dados dos colaboradores do OpenStreetMap, licenciados sob a ODbL 1.0. A atribuição aparece no mapa com link para os [direitos autorais](https://www.openstreetmap.org/copyright).
+
+Os blocos de 256 × 256 pixels usam a grade Web Mercator (EPSG:3857). A resolução no terreno depende da latitude e do zoom. O navegador solicita os blocos necessários à visualização e utiliza o cache HTTP. A consulta é feita durante o uso, sem aquisição de um conjunto datado ou garantia de periodicidade. A camada auxilia a orientação geográfica no teste e não determina a extensão atual dos rios.
+
+O uso interativo local dispensa chave e pagamento. A política exige atribuição visível, envio do referenciador pelo navegador e respeito aos cabeçalhos de cache. Proíbe baixar áreas em massa e preparar mapas offline com esse serviço. A disponibilidade depende de recursos compartilhados, sem garantia. Consulte a [política oficial de uso](https://operations.osmfoundation.org/policies/tiles/).
+
+## Fontes candidatas
+
+As bases abaixo serão investigadas para usos específicos. Antes de incorporar um produto, será preciso verificar sua procedência, licença, cobertura, período de referência e adequação ao uso pretendido.
 
 | Tema | Fontes candidatas | O que investigar |
 | --- | --- | --- |

@@ -1,7 +1,12 @@
 # Créditos de terceiros
 
-Nesta etapa de fundação documental, não há bibliotecas, dependências da aplicação, conjuntos de dados ou recursos gráficos incorporados. O texto oficial da [GNU GPL versão 3](LICENSE) é da Free Software Foundation e foi obtido do [projeto GNU](https://www.gnu.org/licenses/gpl-3.0.txt).
+| Componente | Responsável | Versão | Licença | Finalidade |
+| --- | --- | --- | --- | --- |
+| [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) | Colaboradores do MapLibre | 5.24.1 | BSD-3-Clause | Renderização WebGL, interação e controles cartográficos. |
+| [Vite](https://vite.dev/guide/) | Evan You e colaboradores | 7.3.8 | MIT | Servidor local e compilação da interface. |
+| [TypeScript](https://www.typescriptlang.org/docs/) | Microsoft e colaboradores | 5.9.3 | Apache-2.0 | Verificação estática dos tipos. |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | Colaboradores do OpenStreetMap e OpenStreetMap Foundation | Serviço contínuo, sem versão fixada | Dados sob ODbL 1.0 e política do serviço de blocos | Cartografia raster consultada sob demanda. |
 
-A implementação do Pérola será independente. A simples avaliação de uma tecnologia ou de uma fonte de dados não gera um registro de utilização. Quando houver incorporação, registre o nome do componente ou material, autor ou instituição responsável, versão utilizada, endereço oficial, licença, finalidade no projeto, modificações realizadas e avisos obrigatórios de atribuição. Preserve os avisos e as condições de distribuição de cada material.
+Os pacotes são utilizados sem modificações locais. As versões transitivas e suas origens estão no [arquivo de lock](package-lock.json). Preserve os avisos de copyright, as condições e as isenções das licenças originais. A compilação gera `dist/licencas-de-terceiros.md` com os avisos das dependências empacotadas. Os pacotes instalados contêm seus textos de licença.
 
-Para conjuntos de dados, registre também a procedência e os metadados descritos em [Fontes de dados](FONTES_DE_DADOS.md).
+O mapa exibe a atribuição “© colaboradores do OpenStreetMap” com acesso à página de direitos autorais. As condições do serviço estão em [Fontes de dados](FONTES_DE_DADOS.md). A licença do código autoral do Pérola é a [GNU GPL versão 3](LICENSE), obtida do [projeto GNU](https://www.gnu.org/licenses/gpl-3.0.txt).
