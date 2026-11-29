@@ -1,6 +1,6 @@
 # Where the Waters Meet
 
-![Conceptual artwork inspired by the meeting of the Tapajós and Amazonas rivers](docs/assets/cover.png)
+![Conceptual artwork inspired by the meeting of the Tapajós and Amazonas rivers](docs/assets/cover1.png)
 
 <p align="center">
   <a href="LICENSE"><img alt="GPL-3.0-only license" src="https://img.shields.io/badge/License-GPL--3.0--only-246B58?style=flat-square"></a>
