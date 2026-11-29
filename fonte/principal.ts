@@ -1,9 +1,11 @@
+import licencaMapLibre from "maplibre-gl/LICENSE.txt?url"
 import { acompanharDiagnostico } from "./diagnostico"
 import { Map, NavigationControl, ScaleControl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import './estilo.css'
 import { coordenadas, estilo, visaoInicial } from './cartografia'
 
+document.querySelector<HTMLAnchorElement>("#licenca-cartografia")!.href = licencaMapLibre
 const sobre = document.querySelector<HTMLDialogElement>('#sobre')!
 document.querySelector('#abrir')!.addEventListener('click', () => sobre.showModal())
 const voltar = document.querySelector<HTMLButtonElement>('#voltar')!
