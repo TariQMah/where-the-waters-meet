@@ -1,6 +1,8 @@
 # Autoria
 
-**Kayo Willian** é o autor original do projeto *Pérola: Onde as Águas se Encontram*.
+[English](../../AUTHORS.md)
+
+**Kayo Willian** é o autor original do projeto *Onde as Águas se Encontram*.
 
 Copyright © 2026 Kayo Willian. Santarém, Pará, Brasil.
 

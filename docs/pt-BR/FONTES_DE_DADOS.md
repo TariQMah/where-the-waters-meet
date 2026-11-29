@@ -1,8 +1,10 @@
 # Fontes de dados
 
+[English](../../DATA_SOURCES.md)
+
 ## Base utilizada no mapa experimental
 
-O Pérola consulta a camada raster padrão do OpenStreetMap em `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. A OpenStreetMap Foundation opera o serviço com dados dos colaboradores do OpenStreetMap, licenciados sob a ODbL 1.0. A atribuição aparece no mapa com link para os [direitos autorais](https://www.openstreetmap.org/copyright).
+O projeto Onde as Águas se Encontram consulta a camada raster padrão do OpenStreetMap em `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. A OpenStreetMap Foundation opera o serviço com dados dos colaboradores do OpenStreetMap, licenciados sob a ODbL 1.0. A atribuição aparece no mapa com link para os [direitos autorais](https://www.openstreetmap.org/copyright).
 
 Os blocos de 256 × 256 pixels usam a grade Web Mercator (EPSG:3857). A resolução no terreno depende da latitude e do zoom. O navegador solicita os blocos necessários à visualização e utiliza o cache HTTP. O mapa consulta o serviço durante a navegação. Os blocos não têm uma data de referência única nem frequência garantida de atualização. A camada auxilia a orientação geográfica no teste e não determina a extensão atual dos rios.
 

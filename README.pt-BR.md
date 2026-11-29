@@ -1,0 +1,81 @@
+# Onde as Águas se Encontram
+
+[English](README.md)
+
+Onde as Águas se Encontram é um projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós. O nome do projeto remete ao encontro do Tapajós com o Amazonas.
+
+O mapa experimental da futura `v0.0.1` abre em Santarém. É possível percorrer a região, ajustar o zoom e girar o mapa. A bússola alinha o mapa ao norte. O botão **Voltar à visão inicial** retorna a Santarém. Durante a navegação, o mapa exibe a escala, as coordenadas do centro e os créditos cartográficos.
+
+O seletor de idioma alterna entre inglês e português brasileiro e salva a preferência neste navegador. A troca reabre o mapa na visão inicial. Os nomes no mapa fazem parte dos blocos cartográficos.
+
+## Executar no Ubuntu
+
+Requisitos: Git com acesso ao repositório privado, Node.js 24 LTS, npm e Firefox com WebGL disponível. A instalação e a cartografia online precisam de internet.
+
+```sh
+git clone https://github.com/kayo-willian/onde-as-aguas-se-encontram.git
+cd onde-as-aguas-se-encontram
+npm ci
+npm run dev
+```
+
+Após a renomeação manual, use `https://github.com/kayo-willian/where-the-waters-meet.git` e entre no diretório `where-the-waters-meet`.
+
+Abra o endereço local indicado pelo Vite (normalmente `http://localhost:5173`). Use `npm run typecheck` para conferir os tipos, `npm test` para os testes, `npm run build` para gerar a pasta `dist/` e `npm run preview` para servir essa compilação localmente.
+
+## Teste gráfico no Firefox
+
+O proprietário confirmou que o mapa carregou no Firefox no Ubuntu. O desempenho e o uso de aceleração gráfica ainda não foram verificados.
+
+1. Consulte a seção **Gráficos** de `about:support` e anote a versão do Firefox, o protocolo de janela, a composição e os renderizadores WebGL informados. No Ubuntu de destino, confira se a sessão usa Wayland.
+2. Abra o projeto Onde as Águas se Encontram e confirme que Santarém, o Tapajós e o Amazonas aparecem. Abra **Diagnóstico gráfico**. Registre o contexto usado, o renderizador disponível e a resolução. O navegador pode ocultar o modelo da GPU.
+3. Arraste para mover o mapa. Para girá-lo, mantenha o botão direito pressionado enquanto arrasta. Com o foco no mapa, use as setas para navegar, as teclas de mais e menos para ajustar o zoom e Shift com a seta esquerda ou direita para girar. Confira a escala e as coordenadas. Clique na bússola e depois em **Voltar à visão inicial**.
+4. Com o diagnóstico aberto, arraste continuamente por alguns segundos e observe a última estimativa de quadros por segundo. Repita com a mesma área de janela e zoom. A amostra cobre quadros renderizados durante o movimento, em intervalos de pelo menos meio segundo. Anote travamentos, falhas de carregamento ou mensagens gráficas. Essas medidas ficam no navegador.
+
+O MapLibre 5.24.1 tenta WebGL2 e depois WebGL1. O mapa usa um pixel de renderização por pixel CSS para limitar a carga gráfica em telas de alta densidade. O resultado depende do navegador, driver e GPU. Para identificar o renderizador em uso na Intel HD Graphics 4000, consulte o diagnóstico. O carregamento de blocos fora do cache depende da conexão.
+
+## De Santarém à bacia do Tapajós
+
+A investigação cartográfica começará em Santarém, Pará. O recorte poderá abranger os rios Tapajós, Amazonas e Arapiuns, o Encontro das Águas, Alter do Chão, Belterra, Mojuí dos Campos e os lagos, ilhas, praias e comunidades próximas. A delimitação dependerá da cobertura e da escala dos dados disponíveis.
+
+A expansão acompanhará a bacia do Tapajós através das divisas estaduais. A funcionalidade futura **Seguir o Rio** terá o Tapajós como primeiro percurso, desde sua formação na confluência do Juruena com o Teles Pires até a foz no Amazonas, em Santarém. Para identificar origem, foz, trechos conectados, afluentes, confluências, direção do fluxo, distâncias, territórios atravessados e estações hidrológicas, será preciso validar as conexões da rede hidrográfica.
+
+## Etapas previstas
+
+Após a validação da primeira versão, serão investigados os registros reais de uma estação hidrológica, as superfícies dos rios e os limites territoriais oficiais, considerando qualidade das geometrias, escala, resolução e período de referência.
+
+A visão de longo prazo inclui:
+
+- Mapa interativo em diferentes escalas, com superfícies dos rios, margens, praias, ilhas e representação do Encontro das Águas.
+- Exploração de bacias e redes hidrográficas, com afluentes, confluências, limites municipais e estaduais oficiais, relevo tridimensional e animação da direção do fluxo.
+- Estações hidrológicas, níveis e vazões, séries temporais e histórico de cheias e secas.
+- Precipitação, imagens de satélite, queimadas, dispersão de fumaça e qualidade do ar.
+- Globo terrestre interativo e avaliação de funcionamento parcial sem conexão e de uma aplicação para computador.
+
+## Direção tecnológica
+
+A interface usa TypeScript, HTML e CSS. Vite fornece o ambiente local e compila a aplicação. MapLibre GL JS exibe a cartografia do OpenStreetMap. A avaliação de desempenho no computador de destino orientará a continuidade dessa escolha.
+
+O projeto prevê testar Rust na construção e validação do grafo hidrográfico de **Seguir o Rio**. Cada trecho deverá ter suas conexões verificadas antes de compor percursos ou calcular distâncias ao longo do rio. GeoJSON é um formato candidato para os vetores. Mapshaper poderá simplificar limites compartilhados e QGIS auxiliará a inspeção e a comparação visual das geometrias. PMTiles, Three.js, GLSL, WebAssembly, Tauri, SQLite e Python poderão ser avaliados conforme necessidades concretas.
+
+## Autoria, licença e citação
+
+Kayo Willian criou o projeto Onde as Águas se Encontram em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral será distribuído sob a GNU GPL versão 3 exclusivamente (`GPL-3.0-only`). Materiais de terceiros conservam suas próprias licenças. Consulte a [autoria](docs/pt-BR/AUTORES.md), a [licença integral](LICENSE), os [avisos legais](docs/pt-BR/AVISOS_LEGAIS.md) e a [proposta de termos adicionais, pendente de aprovação](docs/pt-BR/TERMOS_ADICIONAIS.md).
+
+Ao utilizar o projeto Onde as Águas se Encontram em pesquisa, artigo, apresentação ou outro trabalho, cite Kayo Willian, o título do projeto e o repositório conforme os [metadados de citação](CITATION.cff). O inglês é o idioma principal. A documentação e a interface também estão disponíveis em português brasileiro.
+
+## Dados e responsabilidade
+
+O projeto tem finalidade informativa e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte os serviços oficiais competentes. Veja a [isenção de responsabilidade](docs/pt-BR/ISENCAO_DE_RESPONSABILIDADE.md), as [fontes de dados em investigação](docs/pt-BR/FONTES_DE_DADOS.md) e o [registro de créditos de terceiros](docs/pt-BR/CREDITOS_DE_TERCEIROS.md). As [regras do Git](.gitignore) separam arquivos locais dos materiais destinados ao versionamento.
+
+### Assistência de Inteligência Artificial
+
+Onde as Águas se Encontram foi idealizado por Kayo Willian como um projeto independente dedicado à exploração geográfica, hidrológica e ambiental das águas amazônicas.
+
+Embora a ideia original, a direção criativa e as decisões finais pertençam ao seu idealizador, uma parte substancial do planejamento, da implementação, da documentação, dos testes e das revisões técnicas tem sido realizada com assistência de inteligência artificial.
+
+- ChatGPT Plus (GPT-6.2): planejamento do projeto, discussões arquiteturais, orientação e revisão técnica.
+- OpenAI Codex (Astra GPT-6.2): implementação do software, testes, documentação e manutenção do repositório.
+- Claude (Sonnet 5.5): análise técnica independente, revisão crítica e recomendações.
+
+Essas ferramentas auxiliam o processo de desenvolvimento e não implicam vínculo institucional, patrocínio ou endosso.

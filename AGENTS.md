@@ -1,15 +1,9 @@
-# Redação do Pérola
+# Project guidelines
 
-Estas regras valem em todo o repositório. Aplique-as à documentação, à interface, às mensagens da aplicação, aos comentários, aos testes e às mensagens de commit.
+[Português (Brasil)](docs/pt-BR/AGENTS.md)
 
-Escreva em português brasileiro natural, objetivo e profissional. Preserve a acentuação e a pontuação. Descreva o que o leitor precisa saber ou fazer. Evite frases promocionais, exageros, adjetivos desnecessários e construções artificiais, como repetir a mesma introdução em vários parágrafos.
+Use English for source code, comments, tests and commit messages. Maintain the interface and all user documentation in English and Brazilian Portuguese. Keep Brazilian place names in their original form.
 
-Não use emojis, travessões curtos ou longos, separadores horizontais decorativos nem sequências de traços como enfeite. Use parágrafos e títulos para organizar o texto.
+Write clear, factual prose. Preserve accents and punctuation. Avoid promotional claims, needless adjectives and repetitive introductions. Do not use emojis, en or em dashes, decorative rules or repeated hyphens as ornaments. Preserve grammatical hyphens, Markdown table delimiters, commands, technical identifiers, official license texts and mandatory third-party notices.
 
-Mantenha os hífens gramaticais, a sintaxe Markdown (inclusive os delimitadores de tabelas), os identificadores técnicos, os comandos e os símbolos necessários ao código. Preserve integralmente os textos oficiais de licenças, os avisos obrigatórios de terceiros e os materiais que exigem reprodução fiel.
-
-## Identidade Git
-
-Antes de cada commit, confira a identidade efetiva do autor com `git var GIT_AUTHOR_IDENT` e a do committer com `git var GIT_COMMITTER_IDENT`. Ambas devem indicar Kayo Willian e o e-mail `135951118+kayo-willian@users.noreply.github.com`.
-
-Verifique se variáveis de ambiente, especialmente `GIT_AUTHOR_NAME`, `GIT_AUTHOR_EMAIL`, `GIT_COMMITTER_NAME` e `GIT_COMMITTER_EMAIL`, sobrescrevem a configuração local. Se houver divergência, corrija a origem e confira novamente as duas identidades antes de criar o commit.
+Before every commit, run `git var GIT_AUTHOR_IDENT` and `git var GIT_COMMITTER_IDENT`. Both must resolve to Kayo Willian with the address `135951118+kayo-willian@users.noreply.github.com`. Check for environment overrides, including `GIT_AUTHOR_NAME`, `GIT_AUTHOR_EMAIL`, `GIT_COMMITTER_NAME` and `GIT_COMMITTER_EMAIL`. Resolve discrepancies at their source and verify both identities again before committing.

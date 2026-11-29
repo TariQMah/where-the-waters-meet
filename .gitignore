@@ -1,4 +1,4 @@
-# Dependências, compilação e caches de testes
+# Dependencies, build output and test caches
 node_modules/
 dist/
 target/
@@ -11,7 +11,7 @@ coverage/
 .pytest_cache/
 __pycache__/
 
-# Configurações privadas e credenciais locais
+# Private settings and local credentials
 .env
 .env.*
 !.env.example
@@ -22,7 +22,7 @@ __pycache__/
 *.pem.local
 *.key.local
 
-# Dados locais e produtos intermediários, por finalidade
+# Local data and processing outputs
 /dados/downloads/
 /dados/brutos/
 /dados/intermediarios/
@@ -30,7 +30,7 @@ __pycache__/
 /dados/bancos-locais/
 /cache-cartografico/
 
-# Arquivos auxiliares do QGIS e do GDAL
+# QGIS and GDAL auxiliary files
 *.qgs~
 *.qgz~
 *.aux.xml.tmp
@@ -38,7 +38,7 @@ __pycache__/
 *.gpkg-wal
 /gdal-temporario/
 
-# Editores, sistema operacional e registros locais
+# Editors, operating systems and local logs
 *.swp
 *.swo
 *~

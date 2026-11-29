@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Se usar o Pérola em pesquisa, artigo científico, apresentação ou outro trabalho, cite o projeto com os dados abaixo."
-title: "Pérola: Onde as Águas se Encontram"
+message: "If you use Where the Waters Meet in research, articles, presentations or other work, please cite it using this record."
+title: "Where the Waters Meet"
 authors:
   - name: "Kayo Willian"
-abstract: "Projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós e origem em Santarém, Pará, Brasil. A primeira implementação oferece uma base cartográfica interativa para testes locais."
-repository-code: "https://github.com/kayo-willian/onde-as-aguas-se-encontram"
+abstract: "Independent geographic, hydrological and environmental exploration of Amazonian waters, starting with an interactive map of Santarém and the Tapajós."
+repository-code: "https://github.com/kayo-willian/where-the-waters-meet"
 type: software
 license: GPL-3.0-only

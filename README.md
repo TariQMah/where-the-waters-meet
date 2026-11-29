@@ -1,12 +1,14 @@
-# Pérola: Onde as Águas se Encontram
+# Where the Waters Meet
 
-O Pérola é um projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós. O nome vem de “Pérola do Tapajós”, como Santarém é conhecida. O subtítulo remete ao encontro do Tapajós com o Amazonas.
+[Português (Brasil)](README.pt-BR.md)
 
-O mapa experimental da futura `v0.0.1` abre em Santarém. É possível percorrer a região, ajustar o zoom e girar o mapa. A bússola alinha o mapa ao norte. O botão **Voltar à visão inicial** retorna a Santarém. Durante a navegação, o mapa exibe a escala, as coordenadas do centro e os créditos cartográficos.
+Where the Waters Meet is an independent project for geographic, hydrological and environmental exploration of Amazonian waters. Its name refers to the meeting of the Tapajós and Amazonas rivers in Santarém, Pará, Brazil.
 
-## Executar no Ubuntu
+The experimental map for the planned `v0.0.1` opens in Santarém. Pan, zoom and rotate to explore. Click the compass to face north or **Return to initial view** to restore the starting camera. The map shows metric scale, center coordinates and attribution. Choose English or Português (Brasil) in the header. Switching reloads the initial view and saves your preference in this browser. Place names printed on raster tiles come from the map provider.
 
-Requisitos: Git com acesso ao repositório privado, Node.js 24 LTS, npm e Firefox com WebGL disponível. A instalação e a cartografia online precisam de internet.
+## Run locally on Ubuntu
+
+Use Git with access to the private repository, Node.js 24 LTS, npm and a WebGL-capable browser. Installation and online cartography require internet access.
 
 ```sh
 git clone https://github.com/kayo-willian/onde-as-aguas-se-encontram.git
@@ -15,49 +17,55 @@ npm ci
 npm run dev
 ```
 
-Abra o endereço local indicado pelo Vite (normalmente `http://localhost:5173`). Use `npm run verificar` para conferir os tipos, `npm test` para os testes, `npm run build` para gerar a pasta `dist/` e `npm run preview` para servir essa compilação localmente.
+After the owner renames the repository, use `https://github.com/kayo-willian/where-the-waters-meet.git` and enter `where-the-waters-meet`. Open the local address printed by Vite, usually `http://localhost:5173`. Use `npm run typecheck` for type checking, `npm test` for tests, `npm run build` to create `dist/` and `npm run preview` to serve the build locally.
 
-## Teste gráfico no Firefox
+## Graphics testing in Firefox
 
-O proprietário confirmou que o mapa carregou no Firefox no Ubuntu. O desempenho e o uso de aceleração gráfica ainda não foram verificados.
+The owner confirmed that the map loaded in Firefox on Ubuntu. Performance and hardware acceleration have yet to be verified.
 
-1. Consulte a seção **Gráficos** de `about:support` e anote a versão do Firefox, o protocolo de janela, a composição e os renderizadores WebGL informados. No Ubuntu de destino, confira se a sessão usa Wayland.
-2. Abra o Pérola e confirme que Santarém, o Tapajós e o Amazonas aparecem. Abra **Diagnóstico gráfico**. Registre o contexto usado, o renderizador disponível e a resolução. O navegador pode ocultar o modelo da GPU.
-3. Arraste para mover o mapa. Para girá-lo, mantenha o botão direito pressionado enquanto arrasta. Com o foco no mapa, use as setas para navegar, as teclas de mais e menos para ajustar o zoom e Shift com a seta esquerda ou direita para girar. Confira a escala e as coordenadas. Clique na bússola e depois em **Voltar à visão inicial**.
-4. Com o diagnóstico aberto, arraste continuamente por alguns segundos e observe a última estimativa de quadros por segundo. Repita com a mesma área de janela e zoom. A amostra cobre quadros renderizados durante o movimento, em intervalos de pelo menos meio segundo. Anote travamentos, falhas de carregamento ou mensagens gráficas. Essas medidas ficam no navegador.
+1. Open Graphics in `about:support`. Record the Firefox version, window protocol, compositor and WebGL renderers. Check whether Wayland is active.
+2. Locate Santarém, the Tapajós and the Amazonas. Open **Graphics diagnostics** to check the context, renderer and resolution. The browser may hide the GPU model.
+3. Drag to pan or hold the right mouse button and drag to rotate. With the map focused, use arrow keys to pan, plus and minus to zoom and Shift with a lateral arrow to rotate. Check the coordinates, scale, compass and return control.
+4. With diagnostics open, drag continuously for a few seconds. Compare the latest frame estimates at the same window size and zoom. Samples count rendered frames during movement over intervals of at least half a second. Record stalls, tile failures and graphics errors. Diagnostics stay in the browser.
 
-O MapLibre 5.24.1 tenta WebGL2 e depois WebGL1. O mapa usa um pixel de renderização por pixel CSS para limitar a carga gráfica em telas de alta densidade. O resultado depende do navegador, driver e GPU. Para identificar o renderizador em uso na Intel HD Graphics 4000, consulte o diagnóstico. O carregamento de blocos fora do cache depende da conexão.
+MapLibre 5.24.1 tries WebGL2 and falls back to WebGL1. One rendering pixel per CSS pixel limits the load on high-density displays. Check the renderer when testing the Intel HD Graphics 4000. Uncached tiles require a connection.
 
-## De Santarém à bacia do Tapajós
+## Geographic scope and plans
 
-A investigação cartográfica começará em Santarém, Pará. O recorte poderá abranger os rios Tapajós, Amazonas e Arapiuns, o Encontro das Águas, Alter do Chão, Belterra, Mojuí dos Campos e os lagos, ilhas, praias e comunidades próximas. A delimitação dependerá da cobertura e da escala dos dados disponíveis.
+Initial investigations cover Santarém and may include the Tapajós, Amazonas and Arapiuns, the Encontro das Águas, Alter do Chão, Belterra, Mojuí dos Campos and nearby lakes, islands, beaches and communities. Coverage and scale will guide the study area.
 
-A expansão acompanhará a bacia do Tapajós através das divisas estaduais. A funcionalidade futura **Seguir o Rio** terá o Tapajós como primeiro percurso, desde sua formação na confluência do Juruena com o Teles Pires até a foz no Amazonas, em Santarém. Para identificar origem, foz, trechos conectados, afluentes, confluências, direção do fluxo, distâncias, territórios atravessados e estações hidrológicas, será preciso validar as conexões da rede hidrográfica.
+Expansion will follow the Tapajós basin across state boundaries. The planned **Follow the River** feature will start with the Tapajós, from the confluence of the Juruena and Teles Pires to its mouth at Santarém. Identifying origins, mouths, tributaries, distances, flow direction, territories and stations requires validated connections between reaches.
 
-## Etapas previstas
+After validation, the project will investigate real station records, river surfaces, geometry quality and official boundaries, including scale, resolution and reference period. Longer-term goals include:
 
-Após a validação da primeira versão, serão investigados os registros reais de uma estação hidrológica, as superfícies dos rios e os limites territoriais oficiais, considerando qualidade das geometrias, escala, resolução e período de referência.
+- River surfaces, banks, beaches, islands and the Encontro das Águas at different scales.
+- Drainage basins, tributaries, confluences, official municipal and state boundaries, 3D terrain and flow direction animation.
+- Hydrological stations, levels, discharge, time series and flood and drought history.
+- Precipitation, satellite imagery, fires, smoke dispersion and air quality.
+- An interactive globe and evaluation of partial offline use and a desktop application.
 
-A visão de longo prazo inclui:
+## Technology
 
-- Mapa interativo em diferentes escalas, com superfícies dos rios, margens, praias, ilhas e representação do Encontro das Águas.
-- Exploração de bacias e redes hidrográficas, com afluentes, confluências, limites municipais e estaduais oficiais, relevo tridimensional e animação da direção do fluxo.
-- Estações hidrológicas, níveis e vazões, séries temporais e histórico de cheias e secas.
-- Precipitação, imagens de satélite, queimadas, dispersão de fumaça e qualidade do ar.
-- Globo terrestre interativo e avaliação de funcionamento parcial sem conexão e de uma aplicação para computador.
+TypeScript, HTML and CSS form the interface. Vite serves and builds it. MapLibre GL JS renders OpenStreetMap tiles. Testing on the target computer will inform future choices.
 
-## Direção tecnológica
+Rust is under consideration for building and validating the river network graph before tracing routes or measuring distances. GeoJSON is a candidate vector format, Mapshaper could simplify shared boundaries and QGIS could support visual inspection. PMTiles, Three.js, GLSL, WebAssembly, Tauri, SQLite and Python may be evaluated as specific needs arise.
 
-A interface usa TypeScript, HTML e CSS. Vite fornece o ambiente local e compila a aplicação. MapLibre GL JS exibe a cartografia do OpenStreetMap. A avaliação de desempenho no computador de destino orientará a continuidade dessa escolha.
+## Authorship, citation and responsible use
 
-O projeto prevê testar Rust na construção e validação do grafo hidrográfico de **Seguir o Rio**. Cada trecho deverá ter suas conexões verificadas antes de compor percursos ou calcular distâncias ao longo do rio. GeoJSON é um formato candidato para os vetores. Mapshaper poderá simplificar limites compartilhados e QGIS auxiliará a inspeção e a comparação visual das geometrias. PMTiles, Three.js, GLSL, WebAssembly, Tauri, SQLite e Python poderão ser avaliados conforme necessidades concretas.
+Kayo Willian conceived the project in Santarém, Pará, Brazil. Copyright © 2026 Kayo Willian. Original code is licensed under GNU GPL version 3 only (`GPL-3.0-only`). External materials retain their own terms. See [authorship](AUTHORS.md), the [license](LICENSE), [legal notice](NOTICE.md) and [proposed additional terms pending approval](ADDITIONAL_TERMS.md).
 
-## Autoria, licença e citação
+When using the project in research, articles, presentations or other work, cite the author, project title and repository using the [citation metadata](CITATION.cff). English is the primary language. User documentation and the interface are also available in Brazilian Portuguese.
 
-Kayo Willian criou o Pérola em Santarém, Pará, Brasil. Copyright © 2026 Kayo Willian. O código autoral será distribuído sob a GNU GPL versão 3 exclusivamente (`GPL-3.0-only`). Materiais de terceiros conservam suas próprias licenças. Consulte a [autoria](AUTORES.md), a [licença integral](LICENSE), os [avisos legais](AVISOS_LEGAIS.md) e a [proposta de termos adicionais, pendente de aprovação](TERMOS_ADICIONAIS.md).
+The map serves informational and educational purposes. Consult official services for river navigation, warnings and safety decisions. See the [disclaimer](DISCLAIMER.md), [data sources](DATA_SOURCES.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [Git exclusion rules](.gitignore).
 
-Ao utilizar o Pérola em pesquisa, artigo, apresentação ou outro trabalho, cite Kayo Willian, o título do projeto e o repositório conforme os [metadados de citação](CITATION.cff). A documentação técnica e as futuras interfaces, issues e solicitações de integração terão o português brasileiro como idioma principal.
+### AI Assistance
 
-## Dados e responsabilidade
+Where the Waters Meet was conceived by Kayo Willian as an independent project focused on the geographic, hydrological and environmental exploration of Amazonian waters.
 
-O projeto tem finalidade informativa e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte os serviços oficiais competentes. Veja a [isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md), as [fontes de dados em investigação](FONTES_DE_DADOS.md) e o [registro de créditos de terceiros](CREDITOS_DE_TERCEIROS.md). As [regras do Git](.gitignore) separam arquivos locais dos materiais destinados ao versionamento.
+While the original idea, creative direction and final decisions belong to its creator, a substantial part of the planning, implementation, documentation, testing and technical review has been carried out with the assistance of artificial intelligence.
+
+- ChatGPT Plus (GPT-6.2): project planning, architectural discussions, technical guidance and review.
+- OpenAI Codex (Astra GPT-6.2): software implementation, testing, documentation and repository maintenance.
+- Claude (Sonnet 5.5): independent technical analysis, critical review and recommendations.
+
+These tools assist the development process and do not imply institutional affiliation, sponsorship or endorsement.
