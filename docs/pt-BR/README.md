@@ -79,3 +79,5 @@ Embora a ideia original, a direção criativa e as decisões finais pertençam a
 - Claude (Sonnet 5.5): análise técnica independente, revisão crítica e recomendações.
 
 Essas ferramentas auxiliam o processo de desenvolvimento e não implicam vínculo institucional, patrocínio ou endosso.
+
+O projeto teve como inspiração inicial [Where the Water Goes](https://github.com/thecrownjoel/where-the-water-goes), um projeto de código aberto licenciado sob a Apache 2.0.

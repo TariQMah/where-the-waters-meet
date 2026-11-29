@@ -69,3 +69,5 @@ While the original idea, creative direction and final decisions belong to its cr
 - Claude (Sonnet 5.5): independent technical analysis, critical review and recommendations.
 
 These tools assist the development process and do not imply institutional affiliation, sponsorship or endorsement.
+
+The project draws initial inspiration from [Where the Water Goes](https://github.com/thecrownjoel/where-the-water-goes), an open-source project licensed under Apache 2.0.
