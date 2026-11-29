@@ -5,6 +5,7 @@ import { Map, NavigationControl, ScaleControl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import './style.css'
 import { coordinates, mapStyle, initialView } from './cartography'
+import { loadCamera, storeCamera } from './camera'
 
 applyLanguage()
 document.querySelector<HTMLAnchorElement>("#map-license")!.href = mapLibreLicense
@@ -25,7 +26,7 @@ function initialize() {
   let map: Map
   try {
     map = new Map({
-      container: 'map', style: mapStyle(language), ...initialView,
+      container: 'map', style: mapStyle(language), ...loadCamera(sessionStorage),
       pixelRatio: 1, maxZoom: 19, maxPitch: 0,
       attributionControl: { compact: false },
       locale: {
@@ -53,6 +54,7 @@ function initialize() {
   updateCenter()
   trackDiagnostics(map)
   map.on('move', updateCenter)
+  map.on('move', () => storeCamera(sessionStorage, { center: map.getCenter().toArray(), zoom: map.getZoom(), bearing: map.getBearing(), pitch: map.getPitch() }))
   map.on('dataloading', () => {
     if (notice.hidden) status.textContent = text('loadingMap')
   })
