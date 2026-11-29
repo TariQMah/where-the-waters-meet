@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123e40">
+  <title>Pérola — Onde as Águas se Encontram</title>
+</head>
+<body>
+  <header>
+    <div class="identidade"><h1>Pérola</h1><span>Onde as Águas se Encontram</span></div>
+    <button id="abrir" aria-haspopup="dialog">Sobre o Pérola</button>
+  </header>
+  <main aria-label="Exploração geográfica">
+    <section class="barra" aria-label="Visão inicial">
+      <h2>Santarém <small>/ Pará</small></h2>
+      <button id="voltar" disabled>Voltar à visão inicial</button>
+    </section>
+    <div class="quadro">
+      <div id="mapa" aria-label="Mapa interativo"></div>
+      <div id="aviso" role="status" hidden><span></span> <button id="tentar">Tentar novamente</button></div>
+    </div>
+    <footer>
+      <div><span class="rotulo">Centro do mapa</span> <span id="centro">Indisponível</span></div>
+      <details id="diagnostico">
+        <summary>Diagnóstico gráfico</summary>
+        <dl>
+          <dt>Carregamento</dt><dd id="estado" role="status">Inicializando</dd>
+          <dt>WebGL2</dt><dd id="webgl">Em verificação</dd>
+          <dt>Renderizador</dt><dd id="gpu">Indisponível</dd>
+          <dt>Área renderizada</dt><dd id="resolucao">Indisponível</dd>
+          <dt>Quadros por segundo</dt><dd id="fps">Interaja com o mapa</dd>
+        </dl>
+      </details>
+    </footer>
+  </main>
+  <dialog id="sobre" aria-labelledby="titulo-sobre">
+    <h2 id="titulo-sobre">Sobre o Pérola</h2>
+    <p>Um explorador das águas amazônicas, com ponto de partida em Santarém, Pará.</p>
+    <p>Copyright © 2026 Kayo Willian. Código autoral sob a <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL versão 3 exclusivamente</a>.</p>
+    <p>Cartografia © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a>. Visualização com MapLibre GL JS.</p>
+    <p>Projeto experimental e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte as autoridades competentes.</p>
+    <form method="dialog"><button autofocus>Fechar</button></form>
+  </dialog>
+  <script type="module" src="/fonte/principal.ts"></script>
+</body>
+</html>
