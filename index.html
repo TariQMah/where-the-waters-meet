@@ -1,47 +1,48 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123e40">
-  <title>Pérola: Onde as Águas se Encontram</title>
+  <title data-text="name">Where the Waters Meet</title>
 </head>
 <body>
   <header>
-    <div class="identidade"><h1>Pérola</h1><span>Onde as Águas se Encontram</span></div>
-    <button id="abrir" aria-haspopup="dialog">Sobre o Pérola</button>
+    <div class="identity"><h1 data-text="name">Where the Waters Meet</h1></div>
+    <select id="language" data-label="language" aria-label="Language"><option lang="en" value="en">English</option><option lang="pt-BR" value="pt-BR">Português (Brasil)</option></select>
+    <button id="open" aria-haspopup="dialog" data-text="about">About the project</button>
   </header>
-  <main aria-label="Exploração geográfica">
-    <section class="barra" aria-label="Visão inicial">
+  <main data-label="exploration" aria-label="Geographic exploration">
+    <section class="toolbar" data-label="initial" aria-label="Initial view">
       <h2>Santarém<small>, Pará</small></h2>
-      <button id="voltar" disabled>Voltar à visão inicial</button>
+      <button id="reset" disabled data-text="reset">Return to initial view</button>
     </section>
-    <div class="quadro">
-      <div id="mapa" aria-label="Mapa interativo"></div>
-      <div id="aviso" role="status" hidden><span></span> <button id="tentar">Tentar novamente</button></div>
+    <div class="frame">
+      <div id="map" data-label="interactive" aria-label="Interactive map"></div>
+      <div id="notice" role="status" hidden><span></span> <button id="retry" data-text="retry">Try again</button></div>
     </div>
     <footer>
-      <div><span class="rotulo">Centro do mapa</span> <span id="centro">Indisponível</span></div>
-      <details id="diagnostico">
-        <summary>Diagnóstico gráfico</summary>
+      <div><span class="label" data-text="center">Map center</span> <span id="center" data-text="unknown">Unavailable</span></div>
+      <details id="diagnostics">
+        <summary data-text="diagnostics">Graphics diagnostics</summary>
         <dl>
-          <dt>Carregamento</dt><dd id="estado" role="status">Iniciando o mapa</dd>
-          <dt>WebGL2</dt><dd id="webgl">Em verificação</dd>
-          <dt>Renderizador</dt><dd id="gpu">Indisponível</dd>
-          <dt>Área renderizada</dt><dd id="resolucao">Indisponível</dd>
-          <dt>Quadros por segundo</dt><dd id="fps">Mova o mapa para medir</dd>
+          <dt data-text="loading">Loading status</dt><dd id="status" role="status" data-text="starting">Starting the map</dd>
+          <dt>WebGL2</dt><dd id="webgl" data-text="checking">Checking</dd>
+          <dt data-text="renderer">Renderer</dt><dd id="gpu" data-text="unknown">Unavailable</dd>
+          <dt data-text="area">Rendering area</dt><dd id="resolution" data-text="unknown">Unavailable</dd>
+          <dt data-text="fps">Frames per second</dt><dd id="fps" data-text="move">Move the map to measure</dd>
         </dl>
       </details>
     </footer>
   </main>
-  <dialog id="sobre" aria-labelledby="titulo-sobre">
-    <h2 id="titulo-sobre">Sobre o Pérola</h2>
-    <p>O Pérola é um mapa interativo das águas amazônicas. A exploração começa em Santarém, Pará.</p>
-    <p>Copyright © 2026 Kayo Willian. Código autoral sob a <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL versão 3 exclusivamente</a>.</p>
-    <p>Cartografia © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a>. Visualização com <a id="licenca-cartografia">MapLibre GL JS (licença e avisos)</a>.</p>
-    <p>Projeto experimental e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte as autoridades competentes.</p>
-    <form method="dialog"><button autofocus>Fechar</button></form>
+  <dialog id="about" aria-labelledby="about-title">
+    <h2 id="about-title" data-text="about">About the project</h2>
+    <p data-text="description">Explore Amazonian waters on an interactive map starting in Santarém, Pará.</p>
+    <p><span data-text="licenseIntro">Copyright © 2026 Kayo Willian. Original code licensed under</span> <a href="https://www.gnu.org/licenses/gpl-3.0.html" data-text="license">GNU GPL version 3 only</a>.</p>
+    <p><span data-text="credits">Cartography ©</span> <a href="https://www.openstreetmap.org/copyright" data-text="contributors">OpenStreetMap contributors</a>. <span data-text="rendered">Rendered with</span> <a id="map-license" data-text="notices">MapLibre GL JS (license and notices)</a>.</p>
+    <p data-text="warning">Experimental educational project. Consult the relevant authorities for river navigation, alerts and safety guidance.</p>
+    <form method="dialog"><button autofocus data-text="close">Close</button></form>
   </dialog>
-  <script type="module" src="/fonte/principal.ts"></script>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

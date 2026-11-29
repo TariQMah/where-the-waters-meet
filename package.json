@@ -1,5 +1,5 @@
 {
-  "name": "perola",
+  "name": "where-the-waters-meet",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",
@@ -8,10 +8,10 @@
   },
   "scripts": {
     "dev": "vite",
-    "verificar": "tsc --noEmit",
-    "build": "npm run verificar && vite build",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
     "preview": "vite preview",
-    "test": "node --test testes/*.test.mjs"
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "maplibre-gl": "5.24.1"
