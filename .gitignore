@@ -1,0 +1,48 @@
+# Dependências, compilação e caches de testes
+node_modules/
+dist/
+target/
+.vite/
+.vite-temp/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+.cache/
+.pytest_cache/
+__pycache__/
+
+# Configurações privadas e credenciais locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+/credenciais/
+/segredos/
+/tokens/
+*.pem.local
+*.key.local
+
+# Dados locais e produtos intermediários, por finalidade
+/dados/downloads/
+/dados/brutos/
+/dados/intermediarios/
+/dados/cache/
+/dados/bancos-locais/
+/cache-cartografico/
+
+# Arquivos auxiliares do QGIS e do GDAL
+*.qgs~
+*.qgz~
+*.aux.xml.tmp
+*.gpkg-shm
+*.gpkg-wal
+/gdal-temporario/
+
+# Editores, sistema operacional e registros locais
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.log
+/tmp/

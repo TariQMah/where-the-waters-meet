@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Ao utilizar o Pérola em trabalhos acadêmicos, pesquisas, artigos científicos, apresentações ou outros trabalhos, cite o projeto com os dados abaixo."
+title: "Pérola — Onde as Águas se Encontram"
+authors:
+  - name: "Kayo Willian"
+abstract: "Projeto independente de exploração geográfica, hidrológica e ambiental das águas amazônicas, com foco inicial no rio Tapajós e origem em Santarém, Pará, Brasil. Encontra-se em fase de fundação documental."
+repository-code: "https://github.com/kayo-willian/onde-as-aguas-se-encontram"
+type: software
+license: GPL-3.0-only
