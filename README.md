@@ -62,6 +62,8 @@ The map serves informational and educational purposes. Consult official services
 
 See the [contribution guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).
 
+See also the [changelog](CHANGELOG.md), [roadmap](docs/ROADMAP.md), [architecture](docs/ARCHITECTURE.md) and [privacy information](docs/PRIVACY.md).
+
 ### AI Assistance
 
 Where the Waters Meet was conceived by Kayo Willian as an independent project focused on the geographic, hydrological and environmental exploration of Amazonian waters.

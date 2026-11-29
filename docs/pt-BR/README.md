@@ -72,6 +72,8 @@ O projeto tem finalidade informativa e educacional. Para navegação fluvial, al
 
 Consulte o [guia de contribuição](CONTRIBUINDO.md), o [código de conduta](CODIGO_DE_CONDUTA.md) e a [política de segurança](SEGURANCA.md).
 
+Consulte também o [histórico de alterações](HISTORICO_DE_ALTERACOES.md), o [roteiro](ROTEIRO.md), a [arquitetura](ARQUITETURA.md) e as [informações de privacidade](PRIVACIDADE.md).
+
 ### Assistência de Inteligência Artificial
 
 Onde as Águas se Encontram foi idealizado por Kayo Willian como um projeto independente dedicado à exploração geográfica, hidrológica e ambiental das águas amazônicas.
