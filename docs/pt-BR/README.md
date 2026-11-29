@@ -68,6 +68,10 @@ Ao utilizar o projeto Onde as Águas se Encontram em pesquisa, artigo, apresenta
 
 O projeto tem finalidade informativa e educacional. Para navegação fluvial, alertas e decisões de segurança, consulte os serviços oficiais competentes. Veja a [isenção de responsabilidade](ISENCAO_DE_RESPONSABILIDADE.md), as [fontes de dados em investigação](FONTES_DE_DADOS.md) e o [registro de créditos de terceiros](CREDITOS_DE_TERCEIROS.md). As [regras do Git](../../.gitignore) separam arquivos locais dos materiais destinados ao versionamento.
 
+## Contribuição e segurança
+
+Consulte o [guia de contribuição](CONTRIBUINDO.md), o [código de conduta](CODIGO_DE_CONDUTA.md) e a [política de segurança](SEGURANCA.md).
+
 ### Assistência de Inteligência Artificial
 
 Onde as Águas se Encontram foi idealizado por Kayo Willian como um projeto independente dedicado à exploração geográfica, hidrológica e ambiental das águas amazônicas.
