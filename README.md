@@ -1,20 +1,49 @@
 # Where the Waters Meet
 
-![ Conceptual illustration of the meeting of the waters](docs/assets/cover.png)
+![Conceptual artwork inspired by the meeting of the Tapajós and Amazonas rivers](docs/assets/cover.png)
 
-[![Tapajós basin](https://img.shields.io/badge/Focus-Tapaj%C3%B3s%20Basin-126C70?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/ROADMAP.md) [![Origin](https://img.shields.io/badge/Origin-Santar%C3%A9m%2C%20Brazil-267758?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/AUTHORS.md) [![Experimental](https://img.shields.io/badge/Stage-Experimental-9A7136?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/CHANGELOG.md) [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT--BR-526475?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/pt-BR/README.md)
+<p align="center">
+  <a href="LICENSE"><img alt="GPL-3.0-only license" src="https://img.shields.io/badge/License-GPL--3.0--only-246B58?style=flat-square"></a>
+  <a href="package.json"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white"></a>
+  <a href="docs/ARCHITECTURE.md"><img alt="MapLibre GL JS" src="https://img.shields.io/badge/MapLibre_GL_JS-246B58?style=flat-square"></a>
+  <a href="https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/kayo-willian/where-the-waters-meet/ci.yml?branch=main&amp;style=flat-square&amp;label=CI"></a>
+</p>
 
-[![GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-236749?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/LICENSE) [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/package.json) [![MapLibre GL JS](https://img.shields.io/badge/MapLibre%20GL%20JS-5.24-396CB2?style=flat-square)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/package.json) [![WebGL](https://img.shields.io/badge/Rendering-WebGL-990000?style=flat-square&logo=webgl&logoColor=white)](https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/ARCHITECTURE.md) [![CI](https://img.shields.io/github/actions/workflow/status/kayo-willian/where-the-waters-meet/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/kayo-willian/where-the-waters-meet/actions/workflows/ci.yml)
+<p align="center"><strong>Amazonian waters, from Santarém to the Tapajós basin.</strong></p>
 
-[Português (Brasil)](docs/pt-BR/README.md)
+<p align="center">
+  <a href="docs/pt-BR/README.md">Português (Brasil)</a> ·
+  <a href="docs/GETTING_STARTED.md">Getting started</a> ·
+  <a href="docs/ROADMAP.md">Roadmap</a> ·
+  <a href="https://github.com/kayo-willian/where-the-waters-meet/issues">Issues</a>
+</p>
 
-Where the Waters Meet is an independent project for geographic, hydrological and environmental exploration of Amazonian waters. Its name refers to the meeting of the Tapajós and Amazonas rivers in Santarém, Pará, Brazil.
+## Overview
 
-The experimental map for the planned `v0.0.1` opens in Santarém. Pan, zoom and rotate to explore. Click the compass to face north or **Return to initial view** to restore the starting camera. The map shows metric scale, center coordinates and attribution. Choose English or Português (Brasil) in the header. Switching reloads the initial view and saves your preference in this browser. Place names printed on raster tiles come from the map provider.
+Where the Waters Meet is an independent, open-source project for geographic, hydrological and environmental exploration of Amazonian waters. It began in Santarém, Pará, Brazil, where the Tapajós meets the Amazonas.
 
-## Run locally on Ubuntu
+The first study area extends toward the Arapiuns, Alter do Chão, Belterra, Mojuí dos Campos and nearby islands, lakes and beaches. The rivers are the focus; settlements and territorial boundaries provide geographic context.
 
-Use Git, Node.js 24 LTS, npm and a WebGL-capable browser. Installation and online cartography require internet access.
+## Current development
+
+> **Experimental · Pre-release**  
+> The initial map is functional. No stable release or hosted application has been announced.
+
+| Available now | Under investigation |
+| --- | --- |
+| Interactive map centered in Santarém | Verified water surface geometries |
+| Pan, zoom, rotation, compass and reset | Official municipal boundaries |
+| Metric scale and center coordinates | Real hydrological station records |
+| English and Brazilian Portuguese | Connected river network |
+| Local graphics diagnostics | Environmental observations |
+
+The current basemap uses OpenStreetMap raster tiles. Language changes currently reload the initial camera. The map loaded in Firefox on Ubuntu; graphics performance and compatibility across other Linux distributions remain to be tested.
+
+## Getting started
+
+The application is browser-based and is not tied to Ubuntu or any specific Linux distribution.
+
+**Requirements:** Git, Node.js 24 LTS, npm, a browser with compatible WebGL support and an internet connection.
 
 ```sh
 git clone https://github.com/kayo-willian/where-the-waters-meet.git
@@ -23,58 +52,57 @@ npm ci
 npm run dev
 ```
 
-Open the local address printed by Vite, usually `http://localhost:5173`. Use `npm run typecheck` for type checking, `npm test` for tests, `npm run build` to create `dist/` and `npm run preview` to serve the build locally.
+Open the address printed by Vite, usually `http://localhost:5173`. The current version requires no API key or account.
 
-## Graphics testing in Firefox
+For detailed installation, development commands, graphics testing and troubleshooting, read the [getting started guide](docs/GETTING_STARTED.md).
 
-The owner confirmed that the map loaded in Firefox on Ubuntu. Performance and hardware acceleration have yet to be verified.
+## Direction
 
-1. Open Graphics in `about:support`. Record the Firefox version, window protocol, compositor and WebGL renderers. Check whether Wayland is active.
-2. Locate Santarém, the Tapajós and the Amazonas. Open **Graphics diagnostics** to check the context, renderer and resolution. The browser may hide the GPU model.
-3. Drag to pan or hold the right mouse button and drag to rotate. With the map focused, use arrow keys to pan, plus and minus to zoom and Shift with a lateral arrow to rotate. Check the coordinates, scale, compass and return control.
-4. With diagnostics open, drag continuously for a few seconds. Compare the latest frame estimates at the same window size and zoom. Samples count rendered frames during movement over intervals of at least half a second. Record stalls, tile failures and graphics errors. Diagnostics stay in the browser.
+The next phase focuses on verifying geographic and hydrological data before implementing new layers.
 
-MapLibre 5.24.1 tries WebGL2 and falls back to WebGL1. One rendering pixel per CSS pixel limits the load on high-density displays. Check the renderer when testing the Intel HD Graphics 4000. Uncached tiles require a connection.
+**Follow the River** is a planned feature to explore the Tapajós from the Juruena and Teles Pires confluence to its mouth in Santarém. It will require validated river connections to trace routes, tributaries, flow directions and distances.
 
-## Geographic scope and plans
+Later research may include water levels, discharge, floods and droughts, terrain, rainfall, satellite imagery, fires, smoke and air quality, with possible offline access and a globe view.
 
-Initial investigations cover Santarém and may include the Tapajós, Amazonas and Arapiuns, the Encontro das Águas, Alter do Chão, Belterra, Mojuí dos Campos and nearby lakes, islands, beaches and communities. Coverage and scale will guide the study area.
-
-Expansion will follow the Tapajós basin across state boundaries. The planned **Follow the River** feature will start with the Tapajós, from the confluence of the Juruena and Teles Pires to its mouth at Santarém. Identifying origins, mouths, tributaries, distances, flow direction, territories and stations requires validated connections between reaches.
-
-After validation, the project will investigate real station records, river surfaces, geometry quality and official boundaries, including scale, resolution and reference period. Longer-term goals include:
-
-- River surfaces, banks, beaches, islands and the Encontro das Águas at different scales.
-- Drainage basins, tributaries, confluences, official municipal and state boundaries, 3D terrain and flow direction animation.
-- Hydrological stations, levels, discharge, time series and flood and drought history.
-- Precipitation, satellite imagery, fires, smoke dispersion and air quality.
-- An interactive globe and evaluation of partial offline use and a desktop application.
+See the [roadmap](docs/ROADMAP.md) and [data sources](docs/DATA_SOURCES.md) for scope, sequencing and limitations.
 
 ## Technology
 
-TypeScript, HTML and CSS form the interface. Vite serves and builds it. MapLibre GL JS renders OpenStreetMap tiles. Testing on the target computer will inform future choices.
+| Component | Role |
+| --- | --- |
+| TypeScript, HTML and CSS | Browser interface |
+| MapLibre GL JS and WebGL | Map rendering and interaction |
+| OpenStreetMap | Experimental geographic basemap |
+| Vite and Node.js | Development and production build |
+| GitHub Actions | Type checking, automated tests and build |
 
-Rust is under consideration for building and validating the river network graph before tracing routes or measuring distances. GeoJSON is a candidate vector format, Mapshaper could simplify shared boundaries and QGIS could support visual inspection. PMTiles, Three.js, GLSL, WebAssembly, Tauri, SQLite and Python may be evaluated as specific needs arise.
+CodeQL and dependency review are configured for security checks. Dependency version updates are reviewed manually. See [architecture](docs/ARCHITECTURE.md) for technical details and [contributing](CONTRIBUTING.md) for development checks.
 
-## Authorship, citation and responsible use
+## Documentation
 
-Kayo Willian conceived the project in Santarém, Pará, Brazil. Copyright © 2026 Kayo Willian. Original code is licensed under GNU GPL version 3 only (`GPL-3.0-only`). External materials retain their own terms. See [authorship](docs/AUTHORS.md), the [license](LICENSE), [legal notice](docs/NOTICE.md) and [proposed additional terms pending approval](docs/ADDITIONAL_TERMS.md).
+| Explore | Project and community |
+| --- | --- |
+| [Getting started](docs/GETTING_STARTED.md) | [Contributing](CONTRIBUTING.md) |
+| [Roadmap](docs/ROADMAP.md) | [Code of conduct](CODE_OF_CONDUCT.md) |
+| [Architecture](docs/ARCHITECTURE.md) | [Security policy](SECURITY.md) |
+| [Data sources](docs/DATA_SOURCES.md) | [Privacy](docs/PRIVACY.md) |
+| [Changelog](CHANGELOG.md) | [Third-party notices](docs/THIRD_PARTY_NOTICES.md) |
 
-When using the project in research, articles, presentations or other work, cite the author, project title and repository using the [citation metadata](CITATION.cff). English is the primary language. User documentation and the interface are also available in Brazilian Portuguese.
+## Contributing
 
-The map serves informational and educational purposes. Consult official services for river navigation, warnings and safety decisions. See the [disclaimer](docs/DISCLAIMER.md), [data sources](docs/DATA_SOURCES.md), [third-party notices](docs/THIRD_PARTY_NOTICES.md) and [Git exclusion rules](.gitignore).
+Linux testing, geographic research, documentation and code contributions are welcome. Choose a task from the [open issues](https://github.com/kayo-willian/where-the-waters-meet/issues), or share questions and ideas in [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions). Review the contribution and conduct guidelines before submitting changes.
 
-## Contributing and security
+Never commit credentials or confidential API keys, including in client-side configuration. Report vulnerabilities privately according to the [security policy](SECURITY.md).
 
-The repository is public and open to contributions. Browse [open issues](https://github.com/kayo-willian/where-the-waters-meet/issues) for scoped tasks or use [Discussions](https://github.com/kayo-willian/where-the-waters-meet/discussions) for questions and ideas. The project remains experimental; no stable release or hosted application is announced.
+## Authorship and license
 
-See the [contribution guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).
+Created by Kayo Willian in Santarém, Pará, Brazil. Copyright © 2026 Kayo Willian. Original code is distributed under [GPL-3.0-only](LICENSE). External material retains its own terms.
 
-CI checks types, tests and builds on pushes and pull requests. CodeQL and dependency review are configured for the public repository. Dependency version updates are reviewed manually rather than opened automatically. Never include credentials in commits, screenshots, issue reports or client-side configuration. See [security guidance](SECURITY.md) and [privacy information](docs/PRIVACY.md).
+For research and academic use, consult [citation metadata](CITATION.cff). Additional information is available in [authorship](docs/AUTHORS.md), [legal notice](docs/NOTICE.md) and [proposed attribution terms](docs/ADDITIONAL_TERMS.md), which remain pending approval.
 
-See also the [changelog](CHANGELOG.md), [roadmap](docs/ROADMAP.md), [architecture](docs/ARCHITECTURE.md) and [privacy information](docs/PRIVACY.md).
+This is an informational and educational project, not an official navigation, environmental monitoring or safety service. The cover is conceptual artwork, not satellite data. See the [disclaimer](docs/DISCLAIMER.md).
 
-### AI Assistance
+## AI Assistance
 
 Where the Waters Meet was conceived by Kayo Willian as an independent project focused on the geographic, hydrological and environmental exploration of Amazonian waters.
 
