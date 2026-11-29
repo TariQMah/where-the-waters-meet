@@ -37,7 +37,7 @@ The first study area extends toward the Arapiuns, Alter do Chão, Belterra, Moju
 | English and Brazilian Portuguese | Connected river network |
 | Local graphics diagnostics | Environmental observations |
 
-The current basemap uses OpenStreetMap raster tiles. Language changes currently reload the initial camera. The map loaded in Firefox on Ubuntu; graphics performance and compatibility across other Linux distributions remain to be tested.
+The current basemap uses OpenStreetMap raster tiles. Switching languages keeps the map where it was: the camera is saved in the browser's session storage and restored when the page reloads, and it is never sent anywhere. The reset control still returns to the initial view. The map loaded in Firefox on Ubuntu; graphics performance and compatibility across other Linux distributions remain to be tested.
 
 ## Getting started
 
