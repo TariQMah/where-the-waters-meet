@@ -1,3 +1,4 @@
+import { acompanharDiagnostico } from "./diagnostico"
 import { Map, NavigationControl, ScaleControl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import './estilo.css'
@@ -46,6 +47,7 @@ function iniciar() {
     document.querySelector('#centro')!.textContent = coordenadas(lat, lng)
   }
   atualizarCentro()
+  acompanharDiagnostico(mapa)
   mapa.on('move', atualizarCentro)
   mapa.on('dataloading', () => {
     if (aviso.hidden) estado.textContent = 'Carregando cartografia'
