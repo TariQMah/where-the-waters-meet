@@ -1,0 +1,23 @@
+{
+  "name": "perola",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "verificar": "tsc --noEmit",
+    "build": "npm run verificar && vite build",
+    "preview": "vite preview",
+    "test": "node --test testes/*.test.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
