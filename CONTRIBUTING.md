@@ -10,7 +10,7 @@ Open an issue before making a substantial change. For bugs, include reproduction
 
 ## Development
 
-Follow the [README](README.md) using Node.js 24 LTS and npm. Run:
+Follow the [getting started guide](docs/GETTING_STARTED.md) using Node.js 24 LTS and npm. Tests on Linux distributions other than Ubuntu are welcome; report the actual environment rather than assuming compatibility. Run:
 
 ```sh
 npm ci

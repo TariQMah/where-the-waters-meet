@@ -14,4 +14,7 @@
 - Configured CI, CodeQL and dependency review, with manual dependency version updates.
 - Hardened local credential and data exclusions.
 
+- Redesigned both READMEs with shared conceptual artwork, compact badges and a clear distinction between available and planned features.
+- Moved detailed Linux setup and graphics testing to bilingual getting started guides and expanded the research roadmap.
+
 The map loaded on the owner's Ubuntu system. Hardware acceleration and performance remain unverified. No stable release or version tag exists yet.

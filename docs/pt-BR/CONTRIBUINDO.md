@@ -10,7 +10,7 @@ Abra uma issue antes de realizar alterações substanciais. Para erros, inclua p
 
 ## Desenvolvimento
 
-Siga o [README](README.md) utilizando Node.js 24 LTS e npm. Execute:
+Siga o [guia de primeiros passos](PRIMEIROS_PASSOS.md) utilizando Node.js 24 LTS e npm. Testes em outras distribuições Linux são bem-vindos; registre o ambiente real em vez de presumir compatibilidade. Execute:
 
 ```sh
 npm ci
